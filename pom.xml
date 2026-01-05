@@ -131,12 +131,7 @@
 			<version>4.11.0</version>
 		</dependency>
 		
-		<dependency>
-<groupId>io.github.bonigarcia</groupId>
-<artifactId>webdrivermanager</artifactId>
-<version>5.4.1</version> <!-- or latest 5.x -->
-</dependency>
- 
+
 		<!-- https://mvnrepository.com/artifact/org.testng/testng -->
 		<dependency>
 			<groupId>org.testng</groupId>
